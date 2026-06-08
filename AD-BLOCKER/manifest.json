@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "My Ad Blocker",
+  "version": "2.3",
+  "description": "Blocks ads using rules + AI",
+  "permissions": [
+    "storage",
+    "tabs",
+    "activeTab",
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "alarms"
+  ],
+  "host_permissions": [
+  "<all_urls>",
+  "https://easylist.to/*",
+  "https://pgl.yoyo.org/*",
+  "https://filters.adtidy.org/*",
+  "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"],
+    "run_at": "document_start"
+  }],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "declarative_net_request": {
+    "rule_resources": [{
+      "id": "ruleset_1",
+      "enabled": true,
+      "path": "rules.json"
+    }]
+  }
+}

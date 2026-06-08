@@ -1,0 +1,35 @@
+body {
+  width: 200px;
+  padding: 20px;
+  font-family: sans-serif;
+  text-align: center;
+  background: #1a1a2e;
+  color: white;
+  margin: 0;
+}
+h1 { font-size: 18px; margin-bottom: 16px; }
+.number { font-size: 48px; font-weight: bold; color: #68d391; display: block; }
+.label { font-size: 13px; color: #a0aec0; }
+.status {
+  margin-top: 12px;
+  background: #276749;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 12px;
+  display: inline-block;
+}
+#reportBtn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 8px;
+  background: #742a2a;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+#reportBtn:hover {
+  background: #9b2c2c;
+}
